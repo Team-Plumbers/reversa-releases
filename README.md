@@ -1,23 +1,32 @@
-# Auto-Reverse Typo Fixer — Releases
+# Reversa — Releases
 
-Public download feed for **Auto-Reverse Typo Fixer**, an offline Windows 10/11 utility that fixes
-text typed in the wrong keyboard layout (Arabic <-> English) and switches the input language. It also
-includes a manual flip hotkey (Ctrl twice by default).
+Public download feed for **Reversa**, an offline Windows 10/11 utility that fixes text typed in the
+wrong keyboard layout (Arabic <-> English) and switches the input language. It also includes a manual
+flip hotkey (Ctrl twice by default) that can rewrite the last word or the whole current sentence.
 
-Source code (private): <https://github.com/Team-Plumbers/auto-reverse-typo-fixer>
+Source code (private): <https://github.com/Team-Plumbers/reversa>
 
 ## Download
 
-[Latest release](https://github.com/Team-Plumbers/auto-reverse-typo-fixer-releases/releases/latest)
+[Latest release](https://github.com/Team-Plumbers/reversa-releases/releases/latest)
 
 | Asset | What it is |
 |---|---|
-| `arf-win-0.1.1-win-x64.zip` | Portable build: `arf-win.exe` + `data\` dictionaries + license files. **Recommended.** |
-| `arf-win.exe` | The executable alone (needs a `data\` folder with `ar.fst` / `en.fst` next to it). |
+| `Reversa-0.2.0-win-x64.zip` | Portable build: `Reversa.exe` + `data\` dictionaries + license files. **Recommended.** |
+| `Reversa.exe` | The executable alone (needs a `data\` folder with `ar.fst` / `en.fst` next to it). |
 | `*.sha256` | SHA-256 checksum of the matching file. |
 
-Unzip the portable build anywhere and run `arf-win.exe`: the settings window opens and the program
+Unzip the portable build anywhere and run `Reversa.exe`: the settings window opens and the program
 keeps running in the tray after you close it. No installer and no admin rights are required.
+
+## What's new in 0.2.0
+
+- **Flip scope:** the flip hotkey can rewrite only the last word (default) or the whole current
+  sentence/typing run. Change it in the settings window or with `flip_scope` in `config.toml`.
+- **Telegram-style notifications:** corrected/flip/no-text messages now appear as an animated stack in
+  the **bottom-left** corner of the active screen (up to five, older ones slide up and fade out).
+- Renamed to **Reversa** (previously "Auto-Reverse Typo Fixer"). Config, autostart entry and app-data
+  folder migrate automatically from the old name.
 
 ## Notes
 
@@ -30,12 +39,21 @@ keeps running in the tray after you close it. No installer and no admin rights a
 
 ## بالعربية
 
-مستودع التنزيلات العام لبرنامج **Auto-Reverse Typo Fixer**: أداة ويندوز تعمل دون إنترنت وتصحّح
-النص المكتوب بتخطيط لوحة مفاتيح خاطئ (عربي <-> إنجليزي) ثم تبدّل لغة الإدخال، مع اختصار قلب يدوي
-(Ctrl مرتين افتراضيًا).
+مستودع التنزيلات العام لبرنامج **Reversa**: أداة ويندوز تعمل دون إنترنت وتصحّح النص المكتوب بتخطيط
+لوحة مفاتيح خاطئ (عربي <-> إنجليزي) ثم تبدّل لغة الإدخال، مع اختصار قلب يدوي (Ctrl مرتين افتراضيًا)
+يمكنه قلب آخر كلمة أو الجملة الحالية كاملة.
 
-- الكود المصدري (خاص): <https://github.com/Team-Plumbers/auto-reverse-typo-fixer>
-- أحدث إصدار: <https://github.com/Team-Plumbers/auto-reverse-typo-fixer-releases/releases/latest>
+- الكود المصدري (خاص): <https://github.com/Team-Plumbers/reversa>
+- أحدث إصدار: <https://github.com/Team-Plumbers/reversa-releases/releases/latest>
 
-نزّل `arf-win-0.1.1-win-x64.zip`، فك الضغط في أي مجلد، ثم شغّل `arf-win.exe`. لا يحتاج مثبّتًا ولا
+نزّل `Reversa-0.2.0-win-x64.zip`، فك الضغط في أي مجلد، ثم شغّل `Reversa.exe`. لا يحتاج مثبّتًا ولا
 صلاحيات مسؤول. البرنامج غير موقّع رقميًا بعد، لذا قد يعرض SmartScreen تحذيرًا عند أول تشغيل.
+
+### الجديد في 0.2.0
+
+- **نطاق القلب:** يمكن للاختصار قلب آخر كلمة فقط (افتراضي) أو الجملة الحالية كاملة. يُضبط من نافذة
+  الإعدادات أو عبر `flip_scope` في `config.toml`.
+- **إشعارات بأسلوب Telegram:** رسائل التصحيح/القلب/عدم وجود نص تظهر الآن ككومة متحركة في **أسفل يسار**
+  الشاشة النشطة (حتى خمسة، والأقدم يصعد ويتلاشى).
+- تغيّر الاسم إلى **Reversa** (سابقًا "Auto-Reverse Typo Fixer")، مع ترحيل تلقائي للإعدادات ومدخل
+  التشغيل ومجلد بيانات التطبيق.
