@@ -12,12 +12,20 @@ Source code (private): <https://github.com/Team-Plumbers/reversa>
 
 | Asset | What it is |
 |---|---|
-| `Reversa-0.2.0-win-x64.zip` | Portable build: `Reversa.exe` + `data\` dictionaries + license files. **Recommended.** |
+| `Reversa-0.2.1-win-x64.zip` | Portable build: `Reversa.exe` + `data\` dictionaries + license files. **Recommended.** |
 | `Reversa.exe` | The executable alone (needs a `data\` folder with `ar.fst` / `en.fst` next to it). |
 | `*.sha256` | SHA-256 checksum of the matching file. |
 
 Unzip the portable build anywhere and run `Reversa.exe`: the settings window opens and the program
 keeps running in the tray after you close it. No installer and no admin rights are required.
+
+## What's new in 0.2.1
+
+- **Smaller, fully readable notifications:** the bottom-left toast stack uses a smaller font with
+  tighter padding, and each card is measured with the same engine used for painting, so long messages
+  are no longer cut off with an ellipsis.
+- New `--toast-demo` command shows sample notifications for a few seconds (handy for checking the
+  overlay style or after changing display scaling).
 
 ## What's new in 0.2.0
 
@@ -46,8 +54,14 @@ keeps running in the tray after you close it. No installer and no admin rights a
 - الكود المصدري (خاص): <https://github.com/Team-Plumbers/reversa>
 - أحدث إصدار: <https://github.com/Team-Plumbers/reversa-releases/releases/latest>
 
-نزّل `Reversa-0.2.0-win-x64.zip`، فك الضغط في أي مجلد، ثم شغّل `Reversa.exe`. لا يحتاج مثبّتًا ولا
+نزّل `Reversa-0.2.1-win-x64.zip`، فك الضغط في أي مجلد، ثم شغّل `Reversa.exe`. لا يحتاج مثبّتًا ولا
 صلاحيات مسؤول. البرنامج غير موقّع رقميًا بعد، لذا قد يعرض SmartScreen تحذيرًا عند أول تشغيل.
+
+### الجديد في 0.2.1
+
+- **إشعارات أصغر ونص كامل:** كومة الإشعارات في أسفل اليسار بخط أصغر وحشوة أضيق، وتُقاس كل بطاقة
+  بنفس محرّك الرسم، فلا يُقتطع النص الطويل بعد الآن.
+- أمر جديد `--toast-demo` يعرض إشعارات تجريبية لثوانٍ (لمعاينة المظهر أو بعد تغيير تكبير الشاشة).
 
 ### الجديد في 0.2.0
 
