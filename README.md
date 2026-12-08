@@ -12,12 +12,22 @@ Source code (private): <https://github.com/Team-Plumbers/reversa>
 
 | Asset | What it is |
 |---|---|
-| `Reversa-0.2.1-win-x64.zip` | Portable build: `Reversa.exe` + `data\` dictionaries + license files. **Recommended.** |
+| `Reversa-0.3.0-win-x64.zip` | Portable build: `Reversa.exe` + `data\` dictionaries + license files. **Recommended.** |
 | `Reversa.exe` | The executable alone (needs a `data\` folder with `ar.fst` / `en.fst` next to it). |
 | `*.sha256` | SHA-256 checksum of the matching file. |
 
 Unzip the portable build anywhere and run `Reversa.exe`: the settings window opens and the program
 keeps running in the tray after you close it. No installer and no admin rights are required.
+
+## What's new in 0.3.0
+
+- **Fully redesigned settings window:** a hand-drawn header, tabs, segmented options, custom
+  checkboxes and buttons, with proper Arabic/English alignment.
+- **Light/dark theme and Arabic/English** switch instantly in the window, tray menu, tooltips and
+  status notifications, and are stored as `ui_theme` / `ui_language`.
+- **About tab:** version, description, license, data folder and the Team Plumbers link.
+- **Themed save confirmation** instead of the default message box.
+- **Footer link:** "Powered by Team Plumbers" sits at the bottom, and "Team Plumbers" opens the team page.
 
 ## What's new in 0.2.1
 
@@ -54,8 +64,18 @@ keeps running in the tray after you close it. No installer and no admin rights a
 - الكود المصدري (خاص): <https://github.com/Team-Plumbers/reversa>
 - أحدث إصدار: <https://github.com/Team-Plumbers/reversa-releases/releases/latest>
 
-نزّل `Reversa-0.2.1-win-x64.zip`، فك الضغط في أي مجلد، ثم شغّل `Reversa.exe`. لا يحتاج مثبّتًا ولا
+نزّل `Reversa-0.3.0-win-x64.zip`، فك الضغط في أي مجلد، ثم شغّل `Reversa.exe`. لا يحتاج مثبّتًا ولا
 صلاحيات مسؤول. البرنامج غير موقّع رقميًا بعد، لذا قد يعرض SmartScreen تحذيرًا عند أول تشغيل.
+
+### الجديد في 0.3.0
+
+- **واجهة إعدادات جديدة بالكامل:** رأس وتبويبات وأزرار خيارات ومربعات اختيار مرسومة يدويًا، مع
+  محاذاة صحيحة للعربية والإنجليزية.
+- **مظهر فاتح/داكن ولغة عربية/إنجليزية** تُطبَّق فورًا على النافذة وقائمة الـtray والتلميحات والإشعارات،
+  وتُحفظ في `ui_theme` / `ui_language`.
+- **تبويب «حول التطبيق»:** الإصدار والوصف والترخيص ومجلد البيانات ورابط فريق Team Plumbers.
+- **إشعار حفظ مخصص** بنفس هوية الواجهة بدل مربع الرسائل الافتراضي.
+- **تذييل برابط:** «Powered by Team Plumbers» في أسفل النافذة، وكلمة Team Plumbers تفتح صفحة الفريق.
 
 ### الجديد في 0.2.1
 
